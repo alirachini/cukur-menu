@@ -24,8 +24,15 @@
           "available": true
         },
         {
-          "name": "صحن رز ",
+          "name": "صحن رز",
           "price": "500.000 ل.ل",
+          "description": "",
+          "image": "",
+          "available": true
+        },
+        {
+          "name": "فروج عالفحم",
+          "price": "1.100.000 ل.ل",
           "description": "",
           "image": "",
           "available": true
@@ -283,7 +290,7 @@
       "note": "للطلب قبل بوقت • نلبّي المناسبات",
       "dishes": [
         {
-          "name": "رز مندي ملوّن مدخّن + قلوبات ",
+          "name": "رز مندي ملوّن مدخّن + قلوبات",
           "price": "1.100.000 ل.ل",
           "description": "",
           "image": "",
@@ -297,14 +304,14 @@
           "available": true
         },
         {
-          "name": "رز كبسة سادة مدخّن + قلوبات ",
+          "name": "رز كبسة سادة مدخّن + قلوبات",
           "price": "1.100.000 ل.ل",
           "description": "",
           "image": "",
           "available": true
         },
         {
-          "name": "رز بلحمة مفرومة + قلوبات ",
+          "name": "رز بلحمة مفرومة + قلوبات",
           "price": "1.200.000 ل.ل",
           "description": "",
           "image": "",
@@ -346,8 +353,8 @@
           "available": true
         },
         {
-          "name": "منسف رز و لحمة + لحمة كراديش ",
-          "price": "حسب نوع اللحمة و الكمية ",
+          "name": "منسف رز و لحمة + لحمة كراديش",
+          "price": "حسب نوع اللحمة و الكمية",
           "description": "",
           "image": "",
           "available": true
@@ -357,7 +364,7 @@
     {
       "name": "مشاوي",
       "order": 5,
-      "note": "للطلب قبل الوقت و نلبي جميع المناسبات ",
+      "note": "للطلب قبل الوقت و نلبي جميع المناسبات",
       "dishes": [
         {
           "name": "طاووق",
@@ -402,7 +409,7 @@
           "available": true
         },
         {
-          "name": "فروج عالفحم ",
+          "name": "فروج عالفحم",
           "price": "1.100.000",
           "description": "",
           "image": "",
@@ -682,7 +689,7 @@
       "note": "",
       "dishes": [
         {
-          "name": "علبة توم ",
+          "name": "علبة توم",
           "price": "50.000 ل.ل",
           "description": "",
           "image": "",
@@ -703,7 +710,7 @@
           "available": true
         },
         {
-          "name": "علبة حمص ",
+          "name": "علبة حمص",
           "price": "100.000 ل.ل",
           "description": "",
           "image": "",
@@ -724,21 +731,21 @@
           "available": true
         },
         {
-          "name": "علبة صوص أفوكا ",
+          "name": "علبة صوص أفوكا",
           "price": "100.000 ل.ل",
           "description": "",
           "image": "",
           "available": true
         },
         {
-          "name": "علبة مايونيز ",
+          "name": "علبة مايونيز",
           "price": "100.000 ل.ل",
           "description": "",
           "image": "",
           "available": true
         },
         {
-          "name": "علبة كبيس ",
+          "name": "علبة كبيس",
           "price": "50.000 ل.ل",
           "description": "",
           "image": "",
