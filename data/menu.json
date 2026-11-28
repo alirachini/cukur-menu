@@ -362,106 +362,8 @@
       ]
     },
     {
-      "name": "مشاوي",
-      "order": 5,
-      "note": "للطلب قبل الوقت و نلبي جميع المناسبات",
-      "dishes": [
-        {
-          "name": "طاووق",
-          "price": "1.700.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "كباب",
-          "price": "2.250.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "كفتة",
-          "price": "2.250.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "شقف غنم",
-          "price": "3.000.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "مشاوي مشكّل",
-          "price": "3.000.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "جوانح مدخّنة",
-          "price": "900.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "فروج عالفحم",
-          "price": "1.100.000",
-          "description": "",
-          "image": "",
-          "available": true
-        }
-      ]
-    },
-    {
-      "name": "برغر",
-      "order": 6,
-      "note": "",
-      "dishes": [
-        {
-          "name": "ليبانيز برغر",
-          "price": "350.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "تشيز برغر",
-          "price": "400.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "تشكن برغر",
-          "price": "450.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "تشكن تشيز برغر",
-          "price": "500.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        },
-        {
-          "name": "اسكالوب برغر",
-          "price": "450.000 ل.ل",
-          "description": "",
-          "image": "",
-          "available": true
-        }
-      ]
-    },
-    {
       "name": "السلطات",
-      "order": 7,
+      "order": 5,
       "note": "",
       "dishes": [
         {
@@ -503,7 +405,7 @@
     },
     {
       "name": "بطاطا Frozen",
-      "order": 8,
+      "order": 6,
       "note": "",
       "dishes": [
         {
@@ -524,7 +426,7 @@
     },
     {
       "name": "شاورما بالوزن",
-      "order": 9,
+      "order": 7,
       "note": "",
       "dishes": [
         {
@@ -545,7 +447,7 @@
     },
     {
       "name": "المشروبات",
-      "order": 10,
+      "order": 8,
       "note": "",
       "dishes": [
         {
@@ -685,7 +587,7 @@
     },
     {
       "name": "إضافات",
-      "order": 11,
+      "order": 9,
       "note": "",
       "dishes": [
         {
