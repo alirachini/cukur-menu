@@ -112,7 +112,7 @@
           "price": "450.000 ل.ل",
           "description": "",
           "image": "",
-          "available": true
+          "available": false
         },
         {
           "name": "بطاطا",
@@ -126,7 +126,7 @@
           "price": "600.000 ل.ل",
           "description": "",
           "image": "",
-          "available": true
+          "available": false
         },
         {
           "name": "بطاطا بفرنجي",
